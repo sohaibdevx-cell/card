@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/abilities/ability_data.gd" id="1_ability"]
+
+[resource]
+script = ExtResource("1_ability")
+id = &"suppressive_shot"
+display_name = "Suppressive Shot"
+description = "Deal 1 damage to another enemy card."
+trigger = 1
+effect_id = &"damage"
+target = 3
+amount = 1
+exclude_opposite = true

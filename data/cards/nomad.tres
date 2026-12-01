@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card"]
+[ext_resource type="Resource" path="res://data/abilities/reposition.tres" id="2_ability"]
+
+[resource]
+script = ExtResource("1_card")
+id = &"nomad"
+display_name = "Nomad"
+description = "Never stays where it is put."
+faction_id = &"chaos"
+attack = 2
+health = 3
+souls = 2
+abilities = [ExtResource("2_ability")]

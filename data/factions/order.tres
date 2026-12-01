@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="FactionData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/factions/faction_data.gd" id="1_faction"]
+
+[resource]
+script = ExtResource("1_faction")
+id = &"order"
+display_name = "Order"
+color = Color(0.36, 0.55, 0.9, 1)

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card"]
+[ext_resource type="Resource" path="res://data/abilities/mend.tres" id="2_ability"]
+
+[resource]
+script = ExtResource("1_card")
+id = &"field_medic"
+display_name = "Field Medic"
+description = "Patches up the wounded."
+faction_id = &"order"
+attack = 1
+health = 3
+souls = 2
+abilities = [ExtResource("2_ability")]

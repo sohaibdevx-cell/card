@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/abilities/ability_data.gd" id="1_ability"]
+
+[resource]
+script = ExtResource("1_ability")
+id = &"soul_siphon"
+display_name = "Soul Siphon"
+description = "Drain 1 soul from a random enemy card."
+trigger = 0
+effect_id = &"soul_drain"
+target = 3
+amount = 1

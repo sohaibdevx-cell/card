@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card"]
+
+[resource]
+script = ExtResource("1_card")
+id = &"tank"
+display_name = "Tank"
+description = "Soaks damage for the line."
+faction_id = &"order"
+attack = 1
+health = 8
+souls = 3

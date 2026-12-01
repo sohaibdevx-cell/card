@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card"]
+[ext_resource type="Resource" path="res://data/abilities/last_breath.tres" id="2_ability"]
+
+[resource]
+script = ExtResource("1_card")
+id = &"martyr"
+display_name = "Martyr"
+description = "One life, one last strike."
+faction_id = &"spirit"
+attack = 1
+health = 2
+souls = 1
+abilities = [ExtResource("2_ability")]

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="GameConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/game_config.gd" id="1_config"]
+
+[resource]
+script = ExtResource("1_config")
+slot_count = 4
+actions_per_turn = 3
+starting_hp = 20
+starting_hand_size = 4
+max_hand_size = 10
+shuffle_returned_cards = true
+shuffle_deck_on_start = true
+one_attack_per_card_per_turn = true
+reset_health_when_leaving_field = true

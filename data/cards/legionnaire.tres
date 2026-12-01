@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card"]
+[ext_resource type="Resource" path="res://data/abilities/rally.tres" id="2_ability"]
+
+[resource]
+script = ExtResource("1_card")
+id = &"legionnaire"
+display_name = "Legionnaire"
+description = "Stronger beside another Order card."
+faction_id = &"order"
+attack = 2
+health = 4
+souls = 2
+abilities = [ExtResource("2_ability")]
